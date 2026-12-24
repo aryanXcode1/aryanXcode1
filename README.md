@@ -9,6 +9,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/aryan-980531295/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://github.com/aryanXcode1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://leetcode.com/u/aryanxcode1/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.geeksforgeeks.org/profile/aryan870i0h7"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
 </p>
 
 ---
@@ -17,6 +19,7 @@
 
 - 🌱 Learning **Java**, **Python** and **Data Structures & Algorithms**
 - 💡 I enjoy building things and improving a little every day
+- 🧩 Practising on [LeetCode](https://leetcode.com/u/aryanxcode1/) and [GeeksforGeeks](https://www.geeksforgeeks.org/profile/aryan870i0h7)
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/aryan-980531295/)
 
 ## 🛠️ Tech Stack
